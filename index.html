@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NINETY — Forge Unbreakable Discipline (90-Day Challenge)</title>
+<meta name="description" content="NINETY — One focused daily scoreboard for a 90-day discipline challenge. Offline-first, no accounts, data stays on your device.">
+<meta name="theme-color" content="#0b0c10">
+<meta name="color-scheme" content="dark">
+<style>@layer properties;@layer theme, base, components, utilities;@layer theme {:root, :host {--font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue","Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji","Segoe UI Symbol", "Noto Color Emoji";--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;--spacing: 0.25rem;--container-md: 28rem;--container-xl: 36rem;--container-2xl: 42rem;--container-3xl: 48rem;--container-6xl: 72rem;--text-xs: 0.75rem;--text-xs--line-height: calc(1 / 0.75);--text-sm: 0.875rem;--text-sm--line-height: calc(1.25 / 0.875);--text-base: 1rem;--text-base--line-height: calc(1.5 / 1);--text-lg: 1.125rem;--text-lg--line-height: calc(1.75 / 1.125);--text-xl: 1.25rem;--text-xl--line-height: calc(1.75 / 1.25);--text-2xl: 1.5rem;--text-2xl--line-height: calc(2 / 1.5);--text-3xl: 1.875rem;--text-3xl--line-height: calc(2.25 / 1.875);--text-4xl: 2.25rem;--text-4xl--line-height: calc(2.5 / 2.25);--text-5xl: 3rem;--text-5xl--line-height: 1;--text-6xl: 3.75rem;--text-6xl--line-height: 1;--font-weight-medium: 500;--font-weight-semibold: 600;--font-weight-bold: 700;--font-weight-extrabold: 800;--tracking-tighter: -0.05em;--tracking-tight: -0.025em;--tracking-wide: 0.025em;--tracking-wider: 0.05em;--tracking-widest: 0.1em;--leading-relaxed: 1.625;--radius-md: 0.375rem;--radius-lg: 0.5rem;--radius-xl: 0.75rem;--radius-2xl: 1rem;--animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;--default-transition-duration: 150ms;--default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);--default-font-family: var(--font-sans);--default-mono-font-family: var(--font-mono);}}@layer base {*, ::after, ::before, ::backdrop, ::file-selector-button {box-sizing: border-box;margin: 0;padding: 0;border: 0 solid;min-width: 0;}html, :host {line-height: 1.5;-webkit-text-size-adjust: 100%;tab-size: 4;font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings: var(--default-font-feature-settings, normal);font-variation-settings: var(--default-font-variation-settings, normal);-webkit-tap-highlight-color: transparent;}hr {height: 0;color: inherit;border-top-width: 1px;}abbr:where([title]) {-webkit-text-decoration: underline dotted;text-decoration: underline dotted;}h1, h2, h3, h4, h5, h6 {font-size: inherit;font-weight: inherit;}a {color: inherit;-webkit-text-decoration: inherit;text-decoration: inherit;}b, strong {font-weight: bolder;}code, kbd, samp, pre {font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings: var(--default-font-feature-settings, normal);font-variation-settings: var(--default-font-variation-settings, normal);font-size: 1em;}small {font-size: 80%;}sub, sup {font-size: 75%;line-height: 0;position: relative;vertical-align: baseline;}sub {bottom: -0.25em;}sup {top: -0.5em;}table {text-indent: 0;border-color: inherit;border-collapse: collapse;}:-moz-focusring:where(:not(iframe)) {outline: auto;}progress {vertical-align: baseline;}summary {display: list-item;}ol, ul, menu {list-style: none;}img, svg, video, canvas, audio, iframe, embed, object {display: block;vertical-align: middle;}img, video {max-width: 100%;height: auto;}button, input, select, optgroup, textarea, ::file-selector-button {font: inherit;font-feature-settings: inherit;font-variation-settings: inherit;letter-spacing: inherit;color: inherit;border-radius: 0;background-color: transparent;opacity: 1;}:where(select:is([multiple], [size])) optgroup {font-weight: bolder;}:where(select:is([multiple], [size])) optgroup option {padding-inline-start: 20px;}::file-selector-button {margin-inline-end: 4px;}::placeholder {opacity: 1;}@supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {::placeholder {color: currentcolor;@supports (color: color-mix(in lab, red, red)) {color: color-mix(in oklab, currentcolor 50%, transparent);}}}textarea {resize: vertical;}::-webkit-search-decoration {-webkit-appearance: none;}::-webkit-date-and-time-value {min-height: 1lh;text-align: inherit;}::-webkit-datetime-edit {display: inline-flex;}::-webkit-datetime-edit-fields-wrapper {padding: 0;}::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {padding-block: 0;}::-webkit-calendar-picker-indicator {line-height: 1;}:-moz-ui-invalid {box-shadow: none;}button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {appearance: button;}::-webkit-inner-spin-button, ::-webkit-outer-spin-button {height: auto;}[hidden]:where(:not([hidden="until-found"])) {display: none !important;}}@layer utilities {.absolute {position: absolute;}.fixed {position: fixed;}.relative {position: relative;}.sticky {position: sticky;}.inset-0 {inset: 0px;}.inset-x-0 {inset-inline: 0px;}.-top-2 {top: calc(var(--spacing) * -2);}.top-0 {top: 0px;}.top-4 {top: calc(var(--spacing) * 4);}.right-4 {right: calc(var(--spacing) * 4);}.bottom-0 {bottom: 0px;}.bottom-24 {bottom: calc(var(--spacing) * 24);}.left-1\/2 {left: calc(1 / 2 * 100%);}.z-30 {z-index: 30;}.z-40 {z-index: 40;}.z-50 {z-index: 50;}.z-\[60\] {z-index: 60;}.mx-auto {margin-inline: auto;}.mt-0\.5 {margin-top: calc(var(--spacing) * 0.5);}.mt-1 {margin-top: var(--spacing);}.mt-2 {margin-top: calc(var(--spacing) * 2);}.mt-3 {margin-top: calc(var(--spacing) * 3);}.\!mb-0 {margin-bottom: 0px !important;}.mb-1\.5 {margin-bottom: calc(var(--spacing) * 1.5);}.mb-2 {margin-bottom: calc(var(--spacing) * 2);}.mb-10 {margin-bottom: calc(var(--spacing) * 10);}.mb-12 {margin-bottom: calc(var(--spacing) * 12);}.mb-14 {margin-bottom: calc(var(--spacing) * 14);}.ml-3 {margin-left: calc(var(--spacing) * 3);}.block {display: block;}.flex {display: flex;}.grid {display: grid;}.hidden {display: none;}.inline-block {display: inline-block;}.inline-flex {display: inline-flex;}.aspect-\[9\/19\] {aspect-ratio: 9/19;}.h-2 {height: calc(var(--spacing) * 2);}.h-2\.5 {height: calc(var(--spacing) * 2.5);}.h-5 {height: calc(var(--spacing) * 5);}.h-8 {height: calc(var(--spacing) * 8);}.h-9 {height: calc(var(--spacing) * 9);}.h-10 {height: calc(var(--spacing) * 10);}.h-48 {height: calc(var(--spacing) * 48);}.h-52 {height: calc(var(--spacing) * 52);}.h-full {height: 100%;}.max-h-\[92vh\] {max-height: 92vh;}.w-2 {width: calc(var(--spacing) * 2);}.w-5 {width: calc(var(--spacing) * 5);}.w-8 {width: calc(var(--spacing) * 8);}.w-9 {width: calc(var(--spacing) * 9);}.w-10 {width: calc(var(--spacing) * 10);}.w-48 {width: calc(var(--spacing) * 48);}.w-52 {width: calc(var(--spacing) * 52);}.w-full {width: 100%;}.max-w-2xl {max-width: var(--container-2xl);}.max-w-3xl {max-width: var(--container-3xl);}.max-w-6xl {max-width: var(--container-6xl);}.max-w-md {max-width: var(--container-md);}.max-w-xl {max-width: var(--container-xl);}.flex-1 {flex: 1;}.shrink-0 {flex-shrink: 0;}.-translate-x-1\/2 {--tw-translate-x: calc(calc(1 / 2 * 100%) * -1);translate: var(--tw-translate-x) var(--tw-translate-y);}.cursor-pointer {cursor: pointer;}.scroll-mt-24 {scroll-margin-top: calc(var(--spacing) * 24);}.scroll-mt-28 {scroll-margin-top: calc(var(--spacing) * 28);}.list-none {list-style-type: none;}.grid-cols-2 {grid-template-columns: repeat(2, minmax(0, 1fr));}.grid-cols-3 {grid-template-columns: repeat(3, minmax(0, 1fr));}.flex-col {flex-direction: column;}.flex-wrap {flex-wrap: wrap;}.items-center {align-items: center;}.items-start {align-items: flex-start;}.justify-between {justify-content: space-between;}.justify-center {justify-content: center;}.gap-2 {gap: calc(var(--spacing) * 2);}.gap-2\.5 {gap: calc(var(--spacing) * 2.5);}.gap-3 {gap: calc(var(--spacing) * 3);}.gap-4 {gap: calc(var(--spacing) * 4);}.gap-5 {gap: calc(var(--spacing) * 5);}.gap-6 {gap: calc(var(--spacing) * 6);}.gap-8 {gap: calc(var(--spacing) * 8);}.gap-10 {gap: calc(var(--spacing) * 10);}.gap-12 {gap: calc(var(--spacing) * 12);}:where(.space-y-1\.5 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-2 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-2\.5 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-3 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-4 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-5 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-7 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 7) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 7) * calc(1 - var(--tw-space-y-reverse)));}:where(.space-y-8 > :not(:last-child)) {--tw-space-y-reverse: 0;margin-block-start: calc(calc(var(--spacing) * 8) * var(--tw-space-y-reverse));margin-block-end: calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-y-reverse)));}.truncate {overflow: hidden;text-overflow: ellipsis;white-space: nowrap;}.overflow-hidden {overflow: hidden;}.overflow-y-auto {overflow-y: auto;-webkit-overflow-scrolling: touch;}.\!rounded-xl {border-radius: var(--radius-xl) !important;}.rounded-2xl {border-radius: var(--radius-2xl);}.rounded-full {border-radius: calc(infinity * 1px);}.rounded-lg {border-radius: var(--radius-lg);}.rounded-md {border-radius: var(--radius-md);}.rounded-xl {border-radius: var(--radius-xl);}.border {border-style: var(--tw-border-style);border-width: 1px;}.border-t {border-top-style: var(--tw-border-style);border-top-width: 1px;}.border-b {border-bottom-style: var(--tw-border-style);border-bottom-width: 1px;}.\!border-amber-400\/50 {border-color: color-mix(in oklab, #fbbf24 50%, transparent) !important;}.border-amber-400\/25 {border-color: color-mix(in oklab, #fbbf24 25%, transparent);}.border-amber-400\/30 {border-color: color-mix(in oklab, #fbbf24 30%, transparent);}.border-amber-400\/35 {border-color: color-mix(in oklab, #fbbf24 35%, transparent);}.border-emerald-400\/20 {border-color: color-mix(in oklab, #34d399 20%, transparent);}.border-emerald-400\/35 {border-color: color-mix(in oklab, #34d399 35%, transparent);}.border-red-400\/30 {border-color: color-mix(in oklab, #f87171 30%, transparent);}.border-white\/10 {border-color: color-mix(in oklab, #fff 10%, transparent);}.border-white\/15 {border-color: color-mix(in oklab, #fff 15%, transparent);}.border-zinc-600 {border-color: #52525b;}.\!bg-amber-400 {background-color: #fbbf24 !important;}.\!bg-amber-400\/10 {background-color: color-mix(in oklab, #fbbf24 10%, transparent) !important;}.bg-\[\#0b0c10\] {background-color: #0b0c10;}.bg-\[\#0b0c10\]\/95 {background-color: color-mix(in oklab, #0b0c10 95%, transparent);}.bg-\[\#13151c\] {background-color: #13151c;}.bg-amber-400 {background-color: #fbbf24;}.bg-amber-400\/10 {background-color: color-mix(in oklab, #fbbf24 10%, transparent);}.bg-amber-400\/15 {background-color: color-mix(in oklab, #fbbf24 15%, transparent);}.bg-amber-500\/10 {background-color: color-mix(in oklab, #f59e0b 10%, transparent);}.bg-black\/80 {background-color: color-mix(in oklab, #000 80%, transparent);}.bg-emerald-400 {background-color: #34d399;}.bg-emerald-500\/15 {background-color: color-mix(in oklab, #10b981 15%, transparent);}.bg-emerald-950\/60 {background-color: color-mix(in oklab, #022c22 60%, transparent);}.bg-red-500\/10 {background-color: color-mix(in oklab, #ef4444 10%, transparent);}.bg-white {background-color: #fff;}.bg-white\/5 {background-color: color-mix(in oklab, #fff 5%, transparent);}.bg-white\/10 {background-color: color-mix(in oklab, #fff 10%, transparent);}.bg-zinc-800 {background-color: #27272a;}.bg-zinc-900 {background-color: #18181b;}.bg-zinc-900\/70 {background-color: color-mix(in oklab, #18181b 70%, transparent);}.object-contain {object-fit: contain;}.object-cover {object-fit: cover;}.p-1 {padding: var(--spacing);}.p-3 {padding: calc(var(--spacing) * 3);}.p-4 {padding: calc(var(--spacing) * 4);}.p-5 {padding: calc(var(--spacing) * 5);}.p-6 {padding: calc(var(--spacing) * 6);}.p-7 {padding-block: calc(var(--spacing) * 7);padding-inline: calc(var(--spacing) * 7);}.p-8 {padding: calc(var(--spacing) * 8);}.\!px-3 {padding-inline: calc(var(--spacing) * 3) !important;}.\!px-5 {padding-inline: calc(var(--spacing) * 5) !important;}.\!px-7 {padding-inline: calc(var(--spacing) * 7) !important;}.px-2 {padding-inline: calc(var(--spacing) * 2);}.px-2\.5 {padding-inline: calc(var(--spacing) * 2.5);}.px-3 {padding-inline: calc(var(--spacing) * 3);}.px-3\.5 {padding-inline: calc(var(--spacing) * 3.5);}.px-4 {padding-inline: calc(var(--spacing) * 4);}.px-5 {padding-inline: calc(var(--spacing) * 5);}.\!py-1\.5 {padding-block: calc(var(--spacing) * 1.5) !important;}.\!py-3 {padding-block: calc(var(--spacing) * 3) !important;}.\!py-3\.5 {padding-block: calc(var(--spacing) * 3.5) !important;}.\!py-4 {padding-block: calc(var(--spacing) * 4) !important;}.py-0\.5 {padding-block: calc(var(--spacing) * 0.5);}.py-1 {padding-block: var(--spacing);}.py-1\.5 {padding-block: calc(var(--spacing) * 1.5);}.py-2 {padding-block: calc(var(--spacing) * 2);}.py-2\.5 {padding-block: calc(var(--spacing) * 2.5);}.py-3 {padding-block: calc(var(--spacing) * 3);}.py-4 {padding-block: calc(var(--spacing) * 4);}.py-10 {padding-block: calc(var(--spacing) * 10);}.py-20 {padding-block: calc(var(--spacing) * 20);}.pt-1 {padding-top: var(--spacing);}.pt-2 {padding-top: calc(var(--spacing) * 2);}.pt-3 {padding-top: calc(var(--spacing) * 3);}.pt-16 {padding-top: calc(var(--spacing) * 16);}.pr-8 {padding-right: calc(var(--spacing) * 8);}.pb-4 {padding-bottom: calc(var(--spacing) * 4);}.pb-20 {padding-bottom: calc(var(--spacing) * 20);}.pb-24 {padding-bottom: calc(var(--spacing) * 24);}.text-center {text-align: center;}.text-left {text-align: left;}.text-right {text-align: right;}.font-mono {font-family: var(--font-mono);}.\!text-base {font-size: var(--text-base) !important;line-height: var(--tw-leading, var(--text-base--line-height)) !important;}.\!text-sm {font-size: var(--text-sm) !important;line-height: var(--tw-leading, var(--text-sm--line-height)) !important;}.\!text-xs {font-size: var(--text-xs) !important;line-height: var(--tw-leading, var(--text-xs--line-height)) !important;}.text-2xl {font-size: var(--text-2xl);line-height: var(--tw-leading, var(--text-2xl--line-height));}.text-3xl {font-size: var(--text-3xl);line-height: var(--tw-leading, var(--text-3xl--line-height));}.text-4xl {font-size: var(--text-4xl);line-height: var(--tw-leading, var(--text-4xl--line-height));}.text-base {font-size: var(--text-base);line-height: var(--tw-leading, var(--text-base--line-height));}.text-lg {font-size: var(--text-lg);line-height: var(--tw-leading, var(--text-lg--line-height));}.text-sm {font-size: var(--text-sm);line-height: var(--tw-leading, var(--text-sm--line-height));}.text-xl {font-size: var(--text-xl);line-height: var(--tw-leading, var(--text-xl--line-height));}.text-xs {font-size: var(--text-xs);line-height: var(--tw-leading, var(--text-xs--line-height));}.text-\[10px\] {font-size: 10px;}.text-\[11px\] {font-size: 11px;}.leading-\[1\.06\] {--tw-leading: 1.06;line-height: 1.06;}.leading-relaxed {--tw-leading: var(--leading-relaxed);line-height: var(--leading-relaxed);}.\!font-extrabold {--tw-font-weight: var(--font-weight-extrabold) !important;font-weight: var(--font-weight-extrabold) !important;}.font-bold {--tw-font-weight: var(--font-weight-bold);font-weight: var(--font-weight-bold);}.font-extrabold {--tw-font-weight: var(--font-weight-extrabold);font-weight: var(--font-weight-extrabold);}.font-medium {--tw-font-weight: var(--font-weight-medium);font-weight: var(--font-weight-medium);}.font-semibold {--tw-font-weight: var(--font-weight-semibold);font-weight: var(--font-weight-semibold);}.tracking-tight {--tw-tracking: var(--tracking-tight);letter-spacing: var(--tracking-tight);}.tracking-tighter {--tw-tracking: var(--tracking-tighter);letter-spacing: var(--tracking-tighter);}.tracking-wide {--tw-tracking: var(--tracking-wide);letter-spacing: var(--tracking-wide);}.tracking-wider {--tw-tracking: var(--tracking-wider);letter-spacing: var(--tracking-wider);}.tracking-widest {--tw-tracking: var(--tracking-widest);letter-spacing: var(--tracking-widest);}.break-all {word-break: break-all;}.whitespace-nowrap {white-space: nowrap;}.\!text-zinc-950 {color: #09090b !important;}.text-amber-200 {color: #fde68a;}.text-amber-300 {color: #fcd34d;}.text-amber-300\/90 {color: color-mix(in oklab, #fcd34d 90%, transparent);}.text-amber-400 {color: #fbbf24;}.text-emerald-200 {color: #a7f3d0;}.text-emerald-300 {color: #6ee7b7;}.text-emerald-400 {color: #34d399;}.text-emerald-400\/80 {color: color-mix(in oklab, #34d399 80%, transparent);}.text-red-300 {color: #fca5a5;}.text-transparent {color: transparent;}.text-white {color: #fff;}.text-zinc-200 {color: #e4e4e7;}.text-zinc-300 {color: #d4d4d8;}.text-zinc-400 {color: #a1a1aa;}.text-zinc-500 {color: #8d8d98;}.text-zinc-700 {color: #3f3f46;}.text-zinc-950 {color: #09090b;}.uppercase {text-transform: uppercase;}.italic {font-style: italic;}.not-italic {font-style: normal;}.line-through {text-decoration-line: line-through;}.underline {text-decoration-line: underline;}.decoration-amber-400\/70 {text-decoration-color: color-mix(in oklab, #fbbf24 70%, transparent);}.decoration-white\/30 {text-decoration-color: color-mix(in oklab, #fff 30%, transparent);}.underline-offset-4 {text-underline-offset: 4px;}.antialiased {-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;}.shadow-2xl {--tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);}.shadow-lg {--tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);}.transition {transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, opacity, transform;transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));transition-duration: var(--tw-duration, var(--default-transition-duration));}.transition-all {transition-property: color, background-color, border-color, opacity, transform;transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));transition-duration: var(--tw-duration, var(--default-transition-duration));}.duration-300 {--tw-duration: 300ms;transition-duration: 300ms;}.selection\:bg-amber-400 ::selection {background-color: #fbbf24;}.selection\:bg-amber-400::selection {background-color: #fbbf24;}.selection\:text-zinc-950 ::selection {color: #09090b;}.selection\:text-zinc-950::selection {color: #09090b;}.placeholder\:text-zinc-500::placeholder {color: #8d8d98;}@media (hover: hover) {.hover\:border-white\/25:hover {border-color: color-mix(in oklab, #fff 25%, transparent);}.hover\:\!bg-amber-300:hover {background-color: #fcd34d !important;}.hover\:bg-amber-300:hover {background-color: #fcd34d;}.hover\:bg-amber-400\/10:hover {background-color: color-mix(in oklab, #fbbf24 10%, transparent);}.hover\:bg-amber-400\/25:hover {background-color: color-mix(in oklab, #fbbf24 25%, transparent);}.hover\:bg-white\/5:hover {background-color: color-mix(in oklab, #fff 5%, transparent);}.hover\:bg-white\/10:hover {background-color: color-mix(in oklab, #fff 10%, transparent);}.hover\:bg-white\/15:hover {background-color: color-mix(in oklab, #fff 15%, transparent);}.hover\:bg-zinc-800:hover {background-color: #27272a;}.hover\:text-white:hover {color: #fff;}.hover\:text-zinc-200:hover {color: #e4e4e7;}.hover\:text-zinc-300:hover {color: #d4d4d8;}}.focus\:border-amber-400:focus {border-color: #fbbf24;}.focus\:outline-none:focus {--tw-outline-style: none;outline-style: none;}.disabled\:cursor-not-allowed:disabled {cursor: not-allowed;}.disabled\:opacity-35:disabled {opacity: 35%;}.disabled\:opacity-45:disabled {opacity: 45%;}@media (width >= 40rem) {.sm\:inline-flex {display: inline-flex;}.sm\:grid-cols-4 {grid-template-columns: repeat(4, minmax(0, 1fr));}.sm\:gap-6 {gap: calc(var(--spacing) * 6);}.sm\:p-7 {padding: calc(var(--spacing) * 7);}.sm\:p-12 {padding: calc(var(--spacing) * 12);}.sm\:text-4xl {font-size: var(--text-4xl);line-height: var(--tw-leading, var(--text-4xl--line-height));}.sm\:text-5xl {font-size: var(--text-5xl);line-height: var(--tw-leading, var(--text-5xl--line-height));}.sm\:text-6xl {font-size: var(--text-6xl);line-height: var(--tw-leading, var(--text-6xl--line-height));}.sm\:text-base {font-size: var(--text-base);line-height: var(--tw-leading, var(--text-base--line-height));}.sm\:text-lg {font-size: var(--text-lg);line-height: var(--tw-leading, var(--text-lg--line-height));}}@media (width >= 48rem) {.md\:bottom-8 {bottom: calc(var(--spacing) * 8);}.md\:flex {display: flex;}.md\:hidden {display: none;}.md\:grid-cols-3 {grid-template-columns: repeat(3, minmax(0, 1fr));}.md\:flex-row {flex-direction: row;}.md\:items-end {align-items: flex-end;}.md\:pt-24 {padding-top: calc(var(--spacing) * 24);}.md\:pb-0 {padding-bottom: 0px;}.md\:pb-28 {padding-bottom: calc(var(--spacing) * 28);}}@media (width >= 64rem) {.lg\:col-span-5 {grid-column: span 5 / span 5;}.lg\:col-span-7 {grid-column: span 7 / span 7;}.lg\:mx-0 {margin-inline: 0px;}.lg\:grid-cols-12 {grid-template-columns: repeat(12, minmax(0, 1fr));}.lg\:text-\[4\.1rem\] {font-size: 4.1rem;}}}@layer components {.card {border-radius: var(--radius-2xl);border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fff 10%, transparent);background: linear-gradient(180deg, rgba(24,27,36,0.95) 0%, rgba(19,21,28,0.98) 100%);box-shadow: inset 0 1px 0 0 rgba(255,255,255,0.06);transition: transform 180ms ease, border-color 180ms ease;}.card:hover {border-color: rgba(251,191,36,0.22);}.btn {display: inline-flex;align-items: center;justify-content: center;gap: calc(var(--spacing) * 2);border-radius: var(--radius-lg);padding-inline: calc(var(--spacing) * 4);padding-block: calc(var(--spacing) * 2);font-size: var(--text-sm);line-height: var(--tw-leading, var(--text-sm--line-height));--tw-font-weight: var(--font-weight-bold);font-weight: var(--font-weight-bold);transition: transform 150ms ease, background-color 150ms ease, border-color 150ms ease, color 150ms ease;}.btn:active {transform: scale(0.98);}.btn-a {background: linear-gradient(135deg, #fcd34d 0%, #fbbf24 55%, #f59e0b 100%);color: #09090b;&:hover {@media (hover: hover) {filter: brightness(1.05);transform: translateY(-1px);}}}.btn-o {border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fbbf24 35%, transparent);background-color: rgba(251,191,36,0.05);color: #fcd34d;&:hover {@media (hover: hover) {background-color: color-mix(in oklab, #fbbf24 14%, transparent);border-color: rgba(251,191,36,0.55);transform: translateY(-1px);}}}.crypto-card-btn {position: relative;display: flex;align-items: center;justify-content: space-between;gap: 1rem;width: 100%;border-radius: 1rem;border: 1px solid rgba(251, 191, 36, 0.28);background: radial-gradient(circle at 12% 50%, rgba(251, 191, 36, 0.14), rgba(24, 27, 36, 0.92) 62%);padding: 0.95rem 1.2rem;text-align: left;transition: transform 180ms ease, border-color 180ms ease;}.crypto-card-btn:hover {border-color: rgba(251, 191, 36, 0.6);transform: translateY(-2px);}.crypto-card-btn:active {transform: scale(0.99);}.eyebrow {margin-bottom: calc(var(--spacing) * 2);font-size: var(--text-xs);line-height: var(--tw-leading, var(--text-xs--line-height));--tw-font-weight: var(--font-weight-bold);font-weight: var(--font-weight-bold);--tw-tracking: var(--tracking-widest);letter-spacing: var(--tracking-widest);color: #fbbf24;text-transform: uppercase;}.chip {border-radius: calc(infinity * 1px);border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fff 12%, transparent);background: rgba(24,27,36,0.92);padding-inline: calc(var(--spacing) * 3.5);padding-block: calc(var(--spacing) * 1.5);font-size: var(--text-sm);line-height: var(--tw-leading, var(--text-sm--line-height));color: #d4d4d8;}.tier {position: relative;border-radius: var(--radius-xl);border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fff 15%, transparent);background-color: color-mix(in oklab, #fff 5%, transparent);padding-inline: calc(var(--spacing) * 4);padding-block: calc(var(--spacing) * 4);font-size: var(--text-sm);line-height: var(--tw-leading, var(--text-sm--line-height));--tw-font-weight: var(--font-weight-bold);font-weight: var(--font-weight-bold);transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;&:hover {@media (hover: hover) {background-color: color-mix(in oklab, #fff 10%, transparent);transform: translateY(-2px);}}}.faq {border-radius: var(--radius-2xl);border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fff 10%, transparent);background-color: #13151c;padding: calc(var(--spacing) * 5);transition: border-color 160ms ease;}.faq[open] {border-color: rgba(251,191,36,0.3);}.faq summary {display: flex;cursor: pointer;list-style-type: none;align-items: center;justify-content: space-between;--tw-font-weight: var(--font-weight-semibold);font-weight: var(--font-weight-semibold);color: #fff;}.faq p {margin-top: calc(var(--spacing) * 3);font-size: var(--text-sm);line-height: var(--leading-relaxed);color: #a1a1aa;}.ph {display: flex;aspect-ratio: 9/19;align-items: center;justify-content: center;border-radius: var(--radius-2xl);border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fff 12%, transparent);background: radial-gradient(circle at top, rgba(251,191,36,0.08), #13151c 65%);text-align: center;font-size: var(--text-sm);line-height: var(--tw-leading, var(--text-sm--line-height));color: #8d8d98;transition: transform 180ms ease, border-color 180ms ease;overflow: hidden;}.ph:hover {transform: translateY(-3px);border-color: rgba(251,191,36,0.35);}.copy-row {display: flex;align-items: center;justify-content: space-between;gap: calc(var(--spacing) * 2);border-radius: var(--radius-xl);border-style: var(--tw-border-style);border-width: 1px;border-color: color-mix(in oklab, #fff 10%, transparent);background-color: #18181b;padding-inline: calc(var(--spacing) * 3.5);padding-block: calc(var(--spacing) * 2.5);}.qr-box {margin-inline: auto;display: flex;height: calc(var(--spacing) * 52);width: calc(var(--spacing) * 52);align-items: center;justify-content: center;border-radius: var(--radius-xl);background-color: #fff;padding: calc(var(--spacing) * 3);overflow: hidden;}}html, body {overflow-x: clip;scroll-behavior: auto;background: #0b0c10;color-scheme: dark;}@media (width >= 48rem) {html {scroll-behavior: smooth;}}@media (prefers-reduced-motion: reduce) {html {scroll-behavior: auto;}*, *::before, *::after {animation: none !important;transition: none !important;}}.faq summary::-webkit-details-marker {display: none;}body {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;background: radial-gradient(ellipse 80% 45% at 50% -8%, rgba(251,191,36,0.12), transparent 65%), #0b0c10;color: #f4f4f5;}.font-editorial {font-family: Georgia, "Times New Roman", serif;}.grid-pattern {background-image: radial-gradient(rgba(255,255,255,.085) 1px, transparent 1px);background-size: 24px 24px;}.glow-amber {box-shadow: 0 0 48px -14px rgba(245,158,11,.35);}details[open] summary i {transform: rotate(180deg);}button:not(:disabled),[role=button]:not(:disabled) {cursor: pointer;}}</style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-zinc-950 pb-20 md:pb-0">
+<noscript>
+  <div class="bg-amber-500/15 border-b border-amber-400/35 px-4 py-2.5 text-center text-xs text-amber-200">
+    JavaScript is disabled. Enable JavaScript to use the interactive 90-day demo and donation modal.
+  </div>
+</noscript>
+
+<header class="sticky top-0 z-40 border-b border-white/10 bg-[#0b0c10]/95">
+  <div class="max-w-6xl mx-auto px-4 sm:px-5 py-4 flex items-center justify-between gap-2">
+    <a href="#" class="flex items-center gap-2.5 shrink-0">
+      <span class="w-9 h-9 rounded-lg bg-amber-400 text-zinc-950 font-extrabold text-sm flex items-center justify-center tracking-tighter">90D</span>
+      <span class="font-bold tracking-tight text-lg">NINETY<span class="text-amber-400">.</span></span>
+    </a>
+    <nav aria-label="Primary" class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+      <a href="#playground" class="hover:text-white transition">Live Preview</a>
+      <a href="#why-90" class="hover:text-white transition">The Method</a>
+      <a href="#story" class="hover:text-white transition">Story</a>
+      <a href="#faq" class="hover:text-white transition">FAQ</a>
+      <a href="#donate-section" class="hover:text-white transition">Support</a>
+    </nav>
+    <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+      <button type="button" data-donate="upi" class="btn btn-o hidden sm:inline-flex">Support</button>
+      <a href="#download-cta" class="btn btn-a whitespace-nowrap">Get App</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<section class="grid-pattern border-b border-white/10 overflow-x-clip">
+  <div class="max-w-6xl mx-auto px-4 sm:px-5 pt-16 pb-24 md:pt-24 md:pb-28 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 space-y-7 min-w-0">
+      <div class="inline-flex items-start sm:items-center gap-2 px-3 py-1.5 rounded-xl sm:rounded-full bg-amber-400/10 border border-amber-400/25 text-amber-300 text-[11px] sm:text-xs font-semibold tracking-wide uppercase max-w-full leading-snug">
+        <span class="w-2 h-2 rounded-full bg-amber-400 shrink-0 mt-1 sm:mt-0"></span>
+        <span>One Commitment. Ninety Days. Zero Excuses.</span>
+      </div>
+      <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[4.1rem] leading-[1.06] tracking-tight text-white">
+        Stop restarting every Monday. <span class="italic text-amber-400">Finish 90 days.</span>
+      </h1>
+      <p class="text-zinc-400 text-base sm:text-lg max-w-xl leading-relaxed">
+        Most habit apps drown you in charts and guilt. <strong class="text-zinc-200 font-semibold">NINETY</strong> gives you one focused daily scoreboard so momentum compounds naturally — day 1 to day 90.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <span class="chip">✓ Offline-first</span><span class="chip">✓ No account needed</span><span class="chip">✓ Data stays on device</span>
+      </div>
+      <div id="download-cta" class="scroll-mt-28 flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
+        <a id="apkBtn" href="#" rel="noopener noreferrer" class="btn btn-a !px-5 sm:!px-7 !py-3.5 sm:!py-4 !text-sm sm:!text-base !font-extrabold !rounded-xl glow-amber">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+          Download Free APK
+        </a>
+        <button type="button" data-donate="upi" class="btn btn-o !px-4 sm:!px-5 !py-3.5 sm:!py-4 !text-sm sm:!text-base !rounded-xl">
+          Support Build 💛
+        </button>
+      </div>
+      <p class="text-xs text-zinc-500">Free Android APK • v1.0 • ~5 MB • Android 8+ • No ads • Built by an independent creator</p>
+    </div>
+
+    <!-- Simulator -->
+    <div id="playground" class="lg:col-span-5 scroll-mt-24 min-w-0">
+      <div class="card p-4 sm:p-6 shadow-2xl space-y-5">
+        <div class="flex items-start justify-between gap-2 border-b border-white/10 pb-4">
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-widest text-zinc-500 font-semibold">Live Demo (Browser only)</p>
+            <h2 class="text-xl font-bold text-white mt-0.5">Today’s Non-Negotiables</h2>
+          </div>
+          <div class="text-right shrink-0 whitespace-nowrap ml-2 sm:ml-3"><span id="dayLabel" class="text-2xl font-extrabold text-amber-400">Day 1</span><p class="text-[11px] text-zinc-500">of 90 days</p></div>
+        </div>
+        <p id="storageWarn" class="hidden rounded-lg bg-amber-500/10 border border-amber-400/30 px-3 py-2 text-xs text-amber-200">Local storage is unavailable. Demo progress will not be saved.</p>
+
+        <div id="doneBanner" class="hidden rounded-xl bg-emerald-500/15 border border-emerald-400/35 p-4 text-emerald-300 text-xs leading-relaxed space-y-2">
+          <p id="doneTitle" class="font-bold text-sm text-emerald-200">🏆 90-Day Horizon Reached</p>
+          <p id="doneSummary">You reached day 90. Overall consistency across the challenge:</p>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <div class="rounded-lg bg-emerald-950/60 border border-emerald-400/20 px-3 py-2"><p class="text-[10px] uppercase tracking-wider text-emerald-400/80">90-Day Average</p><p id="avg" class="text-base font-extrabold text-white mt-0.5">0.0%</p></div>
+            <div class="rounded-lg bg-emerald-950/60 border border-emerald-400/20 px-3 py-2"><p class="text-[10px] uppercase tracking-wider text-emerald-400/80">Days Logged</p><p id="logged" class="text-base font-extrabold text-white mt-0.5">0 / 90</p></div>
+          </div>
+          <button type="button" data-donate="upi" class="btn btn-a !px-3 !py-1.5 !text-xs mt-1">Enjoyed the demo? Support the build 💛</button>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-2"><span class="text-zinc-400">Daily completion</span><span id="pctLabel" class="font-bold text-zinc-200">0% (0/4)</span></div>
+          <div class="h-2.5 w-full rounded-full bg-zinc-800 overflow-hidden"><div id="bar" class="h-full bg-amber-400 rounded-full transition-all duration-300" style="width:0%"></div></div>
+        </div>
+        <div id="habitList" class="space-y-2.5"></div>
+        <div class="pt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400 border-t border-white/10">
+          <span id="streak" class="font-medium">Tap habits to test the daily flow</span>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="prev" type="button" disabled class="px-2.5 py-1.5 rounded-lg border border-white/10 bg-white/5 text-zinc-300 hover:bg-white/10 font-semibold transition disabled:opacity-35 disabled:cursor-not-allowed">← Prev</button>
+            <button id="next" type="button" class="px-2.5 py-1.5 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 text-amber-300 border border-amber-400/30 font-semibold transition disabled:opacity-45 disabled:cursor-not-allowed">+1 Day →</button>
+            <button id="reset" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-white font-semibold transition">Restart</button>
+          </div>
+        </div>
+      </div>
+      <p class="text-[11px] text-zinc-500 mt-3 text-center">This is a browser demo only. The real app is faster and fully offline.</p>
+    </div>
+  </div>
+</section>
+
+<!-- App Screenshots -->
+<section class="max-w-6xl mx-auto px-4 sm:px-5 py-20">
+  <div class="text-center mb-12">
+    <p class="eyebrow">The Real App</p>
+    <h2 class="font-editorial text-3xl sm:text-4xl text-white">Clean. Focused. Distraction-free.</h2>
+  </div>
+  <div class="grid grid-cols-3 gap-3 sm:gap-6">
+    <div class="ph text-xs sm:text-sm p-1">
+      <img id="shot1" src="/assets/screenshot-1.jpeg" alt="Today screen preview" class="w-full h-full object-cover">
+      <span id="shot1Fb" class="hidden">Screenshot 1<br>(Today)</span>
+    </div>
+    <div class="ph text-xs sm:text-sm p-1">
+      <img id="shot2" src="/assets/screenshot-2.jpeg" alt="Progress screen preview" class="w-full h-full object-cover">
+      <span id="shot2Fb" class="hidden">Screenshot 2<br>(Progress)</span>
+    </div>
+    <div class="ph text-xs sm:text-sm p-1">
+      <img id="shot3" src="/assets/screenshot-3.jpeg" alt="Habits screen preview" class="w-full h-full object-cover">
+      <span id="shot3Fb" class="hidden">Screenshot 3<br>(Habits)</span>
+    </div>
+  </div>
+</section>
+
+<!-- Why 90 -->
+<section id="why-90" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-5 py-20">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+    <div>
+      <p class="eyebrow">Why 90 Days Works</p>
+      <h2 class="font-editorial text-3xl sm:text-5xl text-white">Long enough to change.<br>Short enough to stay sane.</h2>
+    </div>
+    <p class="text-zinc-400 max-w-md text-sm leading-relaxed">A year feels abstract when you’re tired. Three weeks is too easy to slip back. Ninety days is a real season of effort.</p>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="card p-7"><span class="text-xs font-mono text-amber-400">01 / CLARITY</span><h3 class="text-xl font-bold mt-3 mb-2">Fewer rules, sharper focus</h3><p class="text-sm text-zinc-400 leading-relaxed">Pick the few habits that actually move the needle instead of managing a 15-item to-do graveyard.</p></div>
+    <div class="card p-7"><span class="text-xs font-mono text-amber-400">02 / MOMENTUM</span><h3 class="text-xl font-bold mt-3 mb-2">Visible 90-day horizon</h3><p class="text-sm text-zinc-400 leading-relaxed">See where you stand at a glance so skipping today feels like a real choice — not an accident.</p></div>
+    <div class="card p-7"><span class="text-xs font-mono text-amber-400">03 / INDEPENDENCE</span><h3 class="text-xl font-bold mt-3 mb-2">No dark patterns or spam</h3><p class="text-sm text-zinc-400 leading-relaxed">Built cleanly without loud popups, accounts, or paywalls blocking basic self-discipline.</p></div>
+  </div>
+</section>
+
+<!-- Story -->
+<section id="story" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-5 py-20 border-t border-white/10">
+  <div class="grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-5">
+      <div class="card w-48 h-48 flex items-center justify-center text-center text-zinc-500 text-sm mx-auto lg:mx-0 overflow-hidden">
+        <img id="avatarImg" src="/assets/avatar.jpeg" alt="Creator avatar" class="w-full h-full object-cover">
+        <span id="avatarFb" class="hidden">Your Photo<br>or Avatar</span>
+      </div>
+    </div>
+    <div class="lg:col-span-7 space-y-5 min-w-0">
+      <p class="eyebrow !mb-0">Built by one person</p>
+      <h2 class="font-editorial text-3xl sm:text-4xl text-white">I kept restarting every Monday. So I built the tool I actually needed.</h2>
+      <p class="text-zinc-400 leading-relaxed">Most habit apps became another source of guilt and complexity. I wanted something brutally simple: four non-negotiables, a clear 90-day horizon, and zero accounts or tracking.</p>
+      <p class="text-zinc-400 leading-relaxed">NINETY is completely independent — no VCs, no ads, no dark patterns. Your support (if you choose) directly funds updates, testing devices, and keeping it free forever.</p>
+      <p class="text-sm text-zinc-500">— Akshay Rathore</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="scroll-mt-24 max-w-3xl mx-auto px-4 sm:px-5 py-20">
+  <h2 class="font-editorial text-3xl sm:text-4xl text-white mb-10 text-center">Frequently Asked Questions</h2>
+  <div class="space-y-4">
+    <details class="faq"><summary class="gap-3"><span>Is the app really free and offline?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>Yes. The core 90-day tracker is free and works completely offline. No account is required and your data never leaves your device.</p></details>
+    <details class="faq"><summary class="gap-3"><span>Is the APK safe to install?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>Android shows an “unknown source” prompt for any APK outside the Play Store. Allow it only for your browser or file manager, install, then switch it off again.</p></details>
+    <details class="faq"><summary class="gap-3"><span>What platforms are supported?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>Currently Android (APK), optimized for phones. Play Store and iOS are planned based on support.</p></details>
+    <details class="faq"><summary class="gap-3"><span>Can I change the four habits?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>Yes. Edit the habits to match what matters to you. The focus stays on a small set of non-negotiables.</p></details>
+    <details class="faq"><summary class="gap-3"><span>What if I miss a day?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>Life happens. The app shows your overall consistency. The goal is progress over 90 days, not perfection every single day.</p></details>
+    <details class="faq"><summary class="gap-3"><span>Is my data private?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>Yes. All progress is stored locally on your phone. The app has no analytics trackers, no accounts, and no cloud sync.</p></details>
+    <details class="faq"><summary class="gap-3"><span>Why accept donations?</span><i class="not-italic text-zinc-500 transition shrink-0">▼</i></summary><p>To keep the app ad-free and independent. Support is 100% voluntary and covers development time, testing devices, and updates.</p></details>
+  </div>
+</section>
+
+<!-- Donate -->
+<section id="donate-section" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-5 pb-24">
+  <div class="card border-amber-400/25 p-5 sm:p-12 space-y-8">
+    <div class="text-center max-w-2xl mx-auto space-y-3">
+      <span class="eyebrow inline-block">Fuel The Build • 100% Voluntary</span>
+      <h2 class="font-editorial text-3xl sm:text-4xl text-white">Keep NINETY ad-free and focused on real discipline.</h2>
+      <p class="text-sm sm:text-base text-zinc-400 leading-relaxed">No subscriptions. No ads. Ever. Every rupee goes to the goal below.</p>
+    </div>
+
+    <div class="max-w-xl mx-auto w-full">
+      <div class="flex justify-between gap-3 text-xs mb-2"><span id="goalTitle" class="text-zinc-300"></span><span id="goalNums" class="font-bold text-amber-300 shrink-0"></span></div>
+      <div class="h-2.5 rounded-full bg-zinc-800 overflow-hidden"><div id="goalBar" class="h-full bg-amber-400 rounded-full" style="width:0%"></div></div>
+      <p class="text-[11px] text-zinc-500 mt-2">Next after that: reminders, then widgets &amp; backup, then iOS.</p>
+    </div>
+
+    <div class="max-w-2xl mx-auto w-full space-y-4">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <button type="button" data-donate="upi" data-amt="49" class="tier">☕ Chai<br><span class="text-amber-300">₹49</span></button>
+        <button type="button" data-donate="upi" data-amt="149" class="tier !border-amber-400/50 !bg-amber-400/10">
+          <span class="absolute -top-2 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded-full bg-amber-400 text-zinc-950 text-[10px] font-extrabold whitespace-nowrap">Most popular</span>🍕 Pizza<br><span class="text-amber-300">₹149</span>
+        </button>
+        <button type="button" data-donate="upi" data-amt="499" class="tier">🚀 Boost<br><span class="text-amber-300">₹499</span></button>
+        <button type="button" data-donate="upi" data-amt="" class="tier !bg-amber-400 !text-zinc-950 hover:!bg-amber-300">Any amount</button>
+      </div>
+
+      <button type="button" data-donate="crypto" class="crypto-card-btn" aria-label="Pay with Crypto">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center text-amber-300 shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m4.5-14.5H9.75a2.75 2.75 0 0 0 0 5.5h4.5a2.75 2.75 0 0 1 0 5.5H7.5"/>
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-sm font-bold text-white leading-snug">Pay with Crypto</p>
+            <p class="text-xs text-zinc-400 truncate">USDT (TRC20) · Bitcoin (BTC) · Ethereum (ETH)</p>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-1 text-xs font-extrabold text-amber-300 shrink-0">
+          Open Wallet
+          <span aria-hidden="true">→</span>
+        </span>
+      </button>
+    </div>
+
+    <p class="text-xs text-zinc-500 text-center">
+      <a data-cardlink href="#" target="_blank" rel="noopener noreferrer" class="hidden underline hover:text-zinc-300 mr-3">Card / International</a>
+      Support is voluntary and non-refundable. Always double-check the network when sending crypto.
+    </p>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-white/10 py-10 px-4 sm:px-5 text-sm text-zinc-500">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+    <div class="text-center md:text-left"><p class="font-semibold text-zinc-300">NINETY</p><p class="text-xs mt-1">90-Day Discipline Challenge • Data stays on your device</p></div>
+    <div class="flex flex-wrap items-center justify-center gap-5 text-xs">
+      <a href="#faq" class="hover:text-zinc-300 transition">Privacy Policy</a>
+      <a href="#faq" class="hover:text-zinc-300 transition">Terms</a>
+      <a id="contactLink" href="#" class="hover:text-zinc-300 transition">Contact</a>
+      <span>© 2026</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fixed bottom-0 inset-x-0 z-30 md:hidden border-t border-white/10 bg-[#0b0c10] p-3 flex gap-3">
+  <a href="#download-cta" class="btn btn-a flex-1 !py-3">Get App</a>
+  <button id="stickySupport" type="button" data-donate="upi" class="btn btn-o flex-1 !py-3 hidden">Support 💛</button>
+</div>
+
+<!-- Donate modal -->
+<div id="dm" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="dt" class="fixed inset-0 z-50 hidden bg-black/80 items-center justify-center p-3 sm:p-4">
+  <div id="dmc" class="card w-full max-w-md p-5 sm:p-7 relative space-y-4 max-h-[92vh] overflow-y-auto">
+    <button id="dClose" type="button" aria-label="Close donation dialog" class="absolute top-4 right-4 w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-400 hover:text-white flex items-center justify-center transition">✕</button>
+    <div class="pr-8">
+      <span class="eyebrow !mb-0">Fuel The Build</span>
+      <h3 id="dt" class="text-2xl font-bold text-white mt-1">Donate via UPI</h3>
+      <p id="dsub" class="text-sm text-zinc-400 mt-1"></p>
+    </div>
+    <p id="phWarn" role="alert" class="hidden text-xs text-red-300 bg-red-500/10 border border-red-400/30 rounded-lg px-3 py-2">⚠ This is still a placeholder. Set your real UPI ID / wallet address in CFG before going live.</p>
+
+    <div id="pay" class="space-y-4">
+      <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-zinc-900 border border-white/10">
+        <button id="tabUpi" type="button" class="py-2 rounded-lg text-xs font-bold transition">UPI</button>
+        <button id="tabCrypto" type="button" class="py-2 rounded-lg text-xs font-bold transition">Crypto</button>
+      </div>
+
+      <div id="upiPanel" class="space-y-4">
+        <div class="flex items-center justify-between gap-3 rounded-xl bg-zinc-900/90 border border-white/10 px-3.5 py-2.5">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center p-1 overflow-hidden shrink-0">
+              <img id="upiIcon" src="/assets/upi.jpeg" alt="UPI icon" class="w-full h-full object-contain">
+              <span id="upiIconFb" class="hidden text-[10px] font-extrabold text-zinc-900 leading-none">UPI</span>
+            </div>
+            <div class="min-w-0">
+              <p class="text-xs font-bold text-white">Scan QR or Copy UPI ID</p>
+              <p class="text-[11px] text-zinc-400 truncate">Click QR to download JPEG</p>
+            </div>
+          </div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300 shrink-0">UPI</span>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="presets">
+          <button type="button" data-preset="49" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-zinc-900 hover:bg-zinc-800 border border-white/10">☕ ₹49</button>
+          <button type="button" data-preset="149" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-zinc-900 hover:bg-zinc-800 border border-white/10">🍕 ₹149</button>
+          <button type="button" data-preset="499" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-zinc-900 hover:bg-zinc-800 border border-white/10">🚀 ₹499</button>
+          <button type="button" data-preset="" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 border border-white/10 text-zinc-400">Any</button>
+        </div>
+        <div>
+          <label for="amt" class="block text-xs text-zinc-400 mb-1.5">Amount (INR, optional)</label>
+          <input id="amt" type="number" inputmode="numeric" min="1" max="100000" step="1" placeholder="e.g. 199" class="w-full rounded-xl bg-zinc-900 border border-white/15 px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:border-amber-400">
+        </div>
+        <button id="qrBox" type="button" title="Click to download UPI QR JPEG" class="qr-box cursor-pointer hover:ring-2 hover:ring-amber-400/70 transition">
+          <img id="upiQr" src="/assets/upi-qr.jpeg" alt="UPI QR code" class="w-full h-full object-contain">
+          <span id="upiQrFb" class="hidden text-xs font-semibold text-zinc-700 px-2 text-center">Place upi-qr.jpeg in /assets/ or use UPI ID below.</span>
+        </button>
+        <div class="copy-row"><code id="upiId" class="text-sm text-zinc-200 truncate"></code><button type="button" data-copy="upiId" class="btn btn-a !px-3 !py-1.5 !text-xs shrink-0">Copy</button></div>
+      </div>
+
+      <div id="cryptoPanel" class="hidden space-y-4">
+        <div>
+          <label for="coin" class="block text-xs text-zinc-400 mb-1.5">Coin &amp; Network</label>
+          <select id="coin" class="w-full rounded-xl bg-zinc-900 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-400">
+            <option value="usdt_trc20">USDT — TRC20 (Tron)</option>
+            <option value="btc">Bitcoin</option>
+            <option value="eth">Ethereum (ETH)</option>
+          </select>
+        </div>
+        <button id="cQrBox" type="button" title="Click to download Crypto QR JPEG" class="qr-box cursor-pointer hover:ring-2 hover:ring-amber-400/70 transition">
+          <img id="cQr" src="/assets/usdt-trc20-qr.jpeg" alt="Crypto QR code" class="w-full h-full object-contain">
+          <span id="cQrFb" class="hidden text-xs font-semibold text-zinc-700 px-2 text-center">Place wallet QR .jpeg in /assets/ or copy address below.</span>
+        </button>
+        <div class="space-y-1.5">
+          <div class="copy-row"><code id="cAddr" class="text-xs text-zinc-200 break-all"></code><button type="button" data-copy="cAddr" class="btn btn-a !px-3 !py-1.5 !text-xs shrink-0">Copy</button></div>
+          <p id="cNote" class="text-[11px] text-amber-300/90"></p>
+        </div>
+      </div>
+
+      <a data-cardlink href="#" target="_blank" rel="noopener noreferrer" class="btn btn-o w-full hidden">Card / International</a>
+      <button id="paidBtn" type="button" class="w-full py-2.5 rounded-xl border border-white/15 text-sm font-semibold text-zinc-300 hover:bg-white/5 transition">I’ve donated ✓</button>
+    </div>
+
+    <div id="thanks" class="hidden space-y-4 text-center py-2">
+      <p class="text-4xl">💛</p>
+      <p class="text-sm text-zinc-300 leading-relaxed">Payment is not auto-verified, so I’ll take your word for it. Thank you, truly. This keeps NINETY free and ad-free.</p>
+      <button id="shareBtn" type="button" class="btn btn-a w-full !py-3">Share NINETY with a friend</button>
+      <a id="nameMail" href="#" class="block text-xs text-zinc-400 underline hover:text-zinc-200">Want your name in the credits? Email me</a>
+    </div>
+
+    <p class="text-[11px] text-zinc-500 text-center">Thank you for supporting independent software.</p>
+  </div>
+</div>
+
+<p id="toast" role="status" aria-live="polite" class="hidden fixed bottom-24 md:bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-lg bg-emerald-400 text-zinc-950 text-xs font-bold shadow-lg"></p>
+
+<script>
+// ============ CONFIG (/assets/ JPEG paths) ============
+const ASSETS_DIR = "/assets/";
+const CFG = {
+  apk: "YOUR_APK_OR_STORE_LINK",
+  upi: "9977792058@upi",
+  payee: "Akshay Rathore",
+  mail: "aksrat26111996@gmail.com",
+  card: "",
+  goal: { title: "Google Play developer account (one-time $25 fee)", target: 2200, raised: 0 },
+  offlineImages: {
+    upiIcon: ASSETS_DIR + "upi.jpeg",
+    upiQr: ASSETS_DIR + "upi-qr.jpeg",
+    shot1: ASSETS_DIR + "screenshot-1.jpeg",
+    shot2: ASSETS_DIR + "screenshot-2.jpeg",
+    shot3: ASSETS_DIR + "screenshot-3.jpeg",
+    avatar: ASSETS_DIR + "avatar.jpeg"
+  },
+  wallets: {
+    usdt_trc20: { label: "USDT (TRC20)", address: "TYourTronWalletAddressHere1234567890", qr: ASSETS_DIR + "usdt-trc20-qr.jpeg", note: "Send only USDT on TRON (TRC20)." },
+    btc: { label: "Bitcoin (BTC)", address: "bc1qyourbitcoinwalletaddresshere1234567890", qr: ASSETS_DIR + "btc-qr.jpeg", note: "Send only BTC on Bitcoin mainnet." },
+    eth: { label: "Ethereum (ETH)", address: "0xYourEthereumWalletAddressHere1234567890abcdef", qr: ASSETS_DIR + "eth-qr.jpeg", note: "Send only ETH on Ethereum mainnet." }
+  }
+};
+
+const $ = id => document.getElementById(id);
+const MAX_DAYS = 90, MAX_AMT = 100000, KEY = "ninety_90day_sim_v3";
+const HABITS = ["45 min physical training", "Zero doomscrolling before 10 AM", "Read 15 pages of non-fiction", "Plan tomorrow before sleep"];
+const isPlaceholder = s => /yourupi@bank|YOUR_APK|TYourTron|yourbitcoin|0xYourEthereum|your-domain/i.test(s || "");
+const fmt = n => "₹" + n.toLocaleString("en-IN");
+
+let lastFocus = null, toastTimer = null, supportRevealed = false;
+const qrDownloads = {
+  upiQr: { url: CFG.offlineImages.upiQr, filename: "upi-qr.jpeg" },
+  cQr: { url: CFG.wallets.usdt_trc20.qr, filename: "usdt-trc20-qr.jpeg" }
+};
+
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg; t.classList.remove("hidden");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.add("hidden"), 2200);
+}
+
+function revealSupport() {
+  if (supportRevealed) return;
+  supportRevealed = true;
+  $("stickySupport")?.classList.remove("hidden");
+}
+
+function bindOfflineImage(imgId, fbId, src) {
+  const img = $(imgId), fb = $(fbId);
+  if (!img) return;
+  img.addEventListener("load", () => {
+    img.classList.remove("hidden");
+    if (fb) fb.classList.add("hidden");
+  });
+  img.addEventListener("error", () => {
+    img.classList.add("hidden");
+    if (fb) fb.classList.remove("hidden");
+  });
+  img.src = src;
+}
+
+bindOfflineImage("upiIcon", "upiIconFb", CFG.offlineImages.upiIcon);
+bindOfflineImage("shot1", "shot1Fb", CFG.offlineImages.shot1);
+bindOfflineImage("shot2", "shot2Fb", CFG.offlineImages.shot2);
+bindOfflineImage("shot3", "shot3Fb", CFG.offlineImages.shot3);
+bindOfflineImage("avatarImg", "avatarFb", CFG.offlineImages.avatar);
+
+$("apkBtn").href = CFG.apk;
+$("apkBtn").addEventListener("click", e => {
+  if (!CFG.apk || CFG.apk === "#" || isPlaceholder(CFG.apk)) {
+    e.preventDefault();
+    toast("APK link not configured yet");
+  }
+});
+$("contactLink").href = "mailto:" + CFG.mail;
+$("upiId").textContent = CFG.upi;
+document.querySelectorAll("[data-cardlink]").forEach(a => { if (CFG.card) { a.href = CFG.card; a.classList.remove("hidden"); } });
+{
+  const g = CFG.goal;
+  const target = Number(g.target) > 0 ? Number(g.target) : 0;
+  const raised = Number(g.raised) >= 0 ? Number(g.raised) : 0;
+  const pctGoal = target > 0 ? Math.min(100, Math.max(0, Math.round((raised / target) * 100))) : 0;
+  $("goalTitle").textContent = g.title;
+  $("goalNums").textContent = `${fmt(raised)} / ${fmt(target)}`;
+  $("goalBar").style.width = pctGoal + "%";
+}
+
+// ============ Demo simulator ============
+let day = 1, rec = {};
+let storageOk = true;
+try { localStorage.setItem("_t", "1"); localStorage.removeItem("_t"); } catch { storageOk = false; $("storageWarn").classList.remove("hidden"); }
+if (storageOk) {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    if (s && typeof s === "object") {
+      const d = Number(s.day);
+      if (Number.isInteger(d) && d >= 1 && d <= MAX_DAYS) day = d;
+      if (s.rec && typeof s.rec === "object") {
+        for (const k in s.rec) {
+          const n = Number(k), a = s.rec[k];
+          if (Number.isInteger(n) && n >= 1 && n <= MAX_DAYS && Array.isArray(a) && a.length === HABITS.length) {
+            rec[n] = a.map(Boolean);
+          }
+        }
+      }
+    }
+  } catch {}
+}
+const save = () => { if (storageOk) try { localStorage.setItem(KEY, JSON.stringify({ day, rec })); } catch {} };
+const habitsFor = d => rec[d] || (rec[d] = HABITS.map(() => false));
+const pct = a => Math.round(a.filter(Boolean).length / a.length * 100);
+
+function render() {
+  const h = habitsFor(day), list = $("habitList");
+  list.replaceChildren();
+  h.forEach((done, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(done));
+    b.className = "w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl border text-left text-sm transition " +
+      (done ? "bg-amber-400/10 border-amber-400/35 text-white" : "bg-zinc-900/70 border-white/10 text-zinc-400 hover:border-white/25");
+
+    const labelSpan = document.createElement("span");
+    labelSpan.textContent = HABITS[i];
+    if (done) labelSpan.className = "line-through decoration-amber-400/70";
+
+    const checkSpan = document.createElement("span");
+    checkSpan.setAttribute("aria-hidden", "true");
+    checkSpan.textContent = "✓";
+    checkSpan.className = "w-5 h-5 rounded-md flex items-center justify-center text-xs font-bold shrink-0 " +
+      (done ? "bg-amber-400 text-zinc-950" : "border border-zinc-600 text-transparent");
+
+    b.append(labelSpan, checkSpan);
+    b.onclick = () => {
+      h[i] = !h[i];
+      save();
+      render();
+      $("habitList").children[i]?.focus();
+      revealSupport();
+    };
+    list.appendChild(b);
+  });
+
+  const p = pct(h), n = h.filter(Boolean).length, last = day >= MAX_DAYS, st = $("streak");
+  $("pctLabel").textContent = `${p}% (${n}/${h.length})`;
+  $("bar").style.width = p + "%";
+  $("dayLabel").textContent = "Day " + day;
+  $("prev").disabled = day <= 1;
+  $("next").disabled = last;
+  $("next").textContent = last ? "Completed ✓" : "+1 Day →";
+  $("doneBanner").classList.toggle("hidden", !last);
+  $("reset").classList.toggle("hidden", !last);
+
+  if (last) {
+    let t = 0, l = 0;
+    for (let d = 1; d <= MAX_DAYS; d++) if (rec[d]) { t += pct(rec[d]); l++; }
+    const avg = (t / MAX_DAYS).toFixed(1);
+    $("doneTitle").textContent = l === MAX_DAYS ? "🏆 90 Days Challenge Complete!" : "🏁 Reached Day 90";
+    $("doneSummary").textContent = l === MAX_DAYS
+      ? "You logged all 90 days. Overall consistency:"
+      : `You reached Day 90 with ${l} of ${MAX_DAYS} days logged. Overall 90-day consistency:`;
+    $("avg").textContent = avg + "%";
+    $("logged").textContent = `${l} / ${MAX_DAYS}`;
+    st.textContent = `🎉 90-Day Avg: ${avg}%`;
+    st.className = "font-semibold text-emerald-400";
+  } else {
+    st.className = "font-medium";
+    st.textContent = p === 100 ? "🔥 Full day locked in!" : "Tap habits to test the daily flow";
+  }
+}
+$("prev").onclick = () => { if (day > 1) { day--; save(); render(); } };
+$("next").onclick = () => { if (day < MAX_DAYS) { day++; save(); render(); } };
+$("reset").onclick = () => { day = 1; rec = {}; save(); render(); };
+
+if ("IntersectionObserver" in window) {
+  new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        revealSupport();
+        observer.disconnect();
+        break;
+      }
+    }
+  }).observe($("faq"));
+} else {
+  revealSupport();
+}
+
+// ============ UPI & Crypto Modal ============
+const clampAmt = v => { const n = Number(v); return Number.isFinite(n) && n >= 1 ? Math.min(Math.floor(n), MAX_AMT) : null; };
+const tabCls = on => "py-2 rounded-lg text-xs font-bold transition " + (on ? "bg-amber-400 text-zinc-950" : "text-zinc-400 hover:text-white");
+
+function setOfflineQr(imgId, fbId, src, filename) {
+  qrDownloads[imgId] = { url: src, filename };
+  bindOfflineImage(imgId, fbId, src);
+}
+
+function triggerAnchorDownload(href, filename) {
+  const link = document.createElement("a");
+  link.href = href;
+  link.download = filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+}
+
+function downloadFromLoadedImage(img, filename) {
+  if (!img || !img.complete || !img.naturalWidth) return false;
+  try {
+    const canvas = document.createElement("canvas");
+    canvas.width = img.naturalWidth;
+    canvas.height = img.naturalHeight;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return false;
+    ctx.drawImage(img, 0, 0);
+    const dataUrl = canvas.toDataURL("image/jpeg", 0.95);
+    triggerAnchorDownload(dataUrl, filename);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function downloadQr(imgId) {
+  const item = qrDownloads[imgId];
+  if (!item || !item.url) return toast("QR JPEG not set");
+
+  try {
+    const res = await fetch(item.url);
+    if (!res.ok) throw new Error("fetch failed");
+    const blob = await res.blob();
+    const blobUrl = URL.createObjectURL(blob);
+    triggerAnchorDownload(blobUrl, item.filename);
+    setTimeout(() => URL.revokeObjectURL(blobUrl), 1500);
+    toast("Downloaded " + item.filename);
+    return;
+  } catch {}
+
+  const img = $(imgId);
+  if (downloadFromLoadedImage(img, item.filename)) {
+    return toast("Downloaded " + item.filename);
+  }
+
+  window.open(item.url, "_blank", "noopener,noreferrer");
+  toast("Opened " + item.filename);
+}
+
+function updateUpi() {
+  const a = clampAmt($("amt").value);
+  setOfflineQr("upiQr", "upiQrFb", CFG.offlineImages.upiQr, "upi-qr.jpeg");
+  $("dsub").textContent = a
+    ? `${fmt(a)} noted. Scan UPI QR or copy UPI ID.`
+    : "Scan UPI QR or copy UPI ID.";
+  $("phWarn").classList.toggle("hidden", !isPlaceholder(CFG.upi));
+}
+
+function updateCrypto() {
+  const coin = $("coin").value;
+  const w = CFG.wallets[coin];
+  if (!w) return;
+  $("cAddr").textContent = w.address;
+  $("cNote").textContent = w.note;
+  setOfflineQr("cQr", "cQrFb", w.qr, `${coin}-qr.jpeg`);
+  $("dsub").textContent = `Send ${w.label}. Double-check the network.`;
+  $("phWarn").classList.toggle("hidden", !isPlaceholder(w.address));
+}
+
+function setMethod(m) {
+  const c = m === "crypto";
+  $("dt").textContent = c ? "Donate via Crypto" : "Donate via UPI";
+  $("tabUpi").className = tabCls(!c);
+  $("tabCrypto").className = tabCls(c);
+  $("upiPanel").classList.toggle("hidden", c);
+  $("cryptoPanel").classList.toggle("hidden", !c);
+  c ? updateCrypto() : updateUpi();
+}
+
+function openModal(method, amt) {
+  revealSupport();
+  const active = document.activeElement;
+  lastFocus = active && active.isConnected ? active : null;
+  $("pay").classList.remove("hidden");
+  $("thanks").classList.add("hidden");
+  $("amt").value = clampAmt(amt) || "";
+  setMethod(method === "crypto" ? "crypto" : "upi");
+  const dm = $("dm");
+  dm.classList.remove("hidden"); dm.classList.add("flex");
+  dm.setAttribute("aria-hidden", "false");
+  document.body.classList.add("overflow-hidden");
+  $("dClose").focus();
+}
+function closeModal() {
+  const dm = $("dm");
+  if (dm.classList.contains("hidden")) return;
+  dm.classList.add("hidden"); dm.classList.remove("flex");
+  dm.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("overflow-hidden");
+  if (lastFocus && lastFocus.isConnected && lastFocus.offsetParent !== null) {
+    lastFocus.focus();
+  }
+  lastFocus = null;
+}
+
+async function copyText(id) {
+  const text = $(id).textContent.trim();
+  if (!text) return;
+  try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return toast("Copied! Thank you 💛"); } } catch {}
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.cssText = "position:fixed;opacity:0";
+    document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+    toast("Copied! Thank you 💛");
+  } catch { toast("Copy manually: " + text); }
+}
+
+function showThanks() {
+  $("pay").classList.add("hidden");
+  $("thanks").classList.remove("hidden");
+  $("phWarn").classList.add("hidden");
+  $("dt").textContent = "Thank you 💛";
+  $("dsub").textContent = "";
+  $("nameMail").href = `mailto:${CFG.mail}?subject=${encodeURIComponent("NINETY supporter")}&body=${encodeURIComponent("Hi! Please add this name to the credits: ")}`;
+}
+
+async function shareSite() {
+  const data = {
+    title: "NINETY",
+    text: "A simple 90-day discipline tracker. Free, offline, no ads.",
+    url: location.href.split("#")[0]
+  };
+  try {
+    if (navigator.share) {
+      await navigator.share(data);
+      return;
+    }
+  } catch (err) {
+    if (err && err.name === "AbortError") return;
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(data.url);
+      toast("Link copied");
+      return;
+    } catch {}
+  }
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = data.url;
+    ta.style.cssText = "position:fixed;opacity:0";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+    toast("Link copied");
+  } catch {
+    toast("Copy link: " + data.url);
+  }
+}
+
+document.addEventListener("click", e => {
+  const d = e.target.closest("[data-donate]");
+  if (d) return openModal(d.dataset.donate, d.dataset.amt);
+  const c = e.target.closest("[data-copy]");
+  if (c) return copyText(c.dataset.copy);
+  const p = e.target.closest("[data-preset]");
+  if (p) { $("amt").value = clampAmt(p.dataset.preset) || ""; updateUpi(); }
+});
+$("qrBox").addEventListener("click", () => downloadQr("upiQr"));
+$("cQrBox").addEventListener("click", () => downloadQr("cQr"));
+$("amt").addEventListener("keydown", e => {
+  if (["e", "E", "+", "-", "."].includes(e.key)) e.preventDefault();
+});
+$("amt").addEventListener("input", () => {
+  const raw = $("amt").value;
+  if (raw !== "" && !/^\d+$/.test(raw)) {
+    $("amt").value = raw.replace(/\D+/g, "");
+  }
+  updateUpi();
+});
+$("amt").addEventListener("blur", () => {
+  const raw = $("amt").value.trim();
+  if (raw === "") {
+    updateUpi();
+    return;
+  }
+  const v = clampAmt(raw);
+  if (v) {
+    $("amt").value = String(v);
+  } else {
+    $("amt").value = "";
+    toast("Enter a whole amount between ₹1 and ₹1,00,000");
+  }
+  updateUpi();
+});
+$("coin").addEventListener("change", updateCrypto);
+$("tabUpi").onclick = () => setMethod("upi");
+$("tabCrypto").onclick = () => setMethod("crypto");
+$("paidBtn").onclick = showThanks;
+$("shareBtn").onclick = shareSite;
+$("dClose").onclick = closeModal;
+
+let backdropDown = false;
+$("dm").addEventListener("mousedown", e => { backdropDown = e.target === $("dm"); });
+$("dm").addEventListener("click", e => {
+  if (backdropDown && e.target === $("dm")) closeModal();
+  backdropDown = false;
+});
+
+document.addEventListener("keydown", e => {
+  if ($("dm").classList.contains("hidden")) return;
+  if (e.key === "Escape") return closeModal();
+  if (e.key !== "Tab") return;
+  const f = [...$("dmc").querySelectorAll("button,a[href],input,select")].filter(el => el.offsetParent !== null);
+  if (!f.length) return;
+  const first = f[0], last = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
+
+render();
+</script>
+</body>
+</html>
